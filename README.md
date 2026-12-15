@@ -25,7 +25,7 @@
 
 | 技術 | 経験年数 |
 |---|---|
-| Python | 約6年半（全案件で使用） |
+| Python | 約6年半 |
 | TypeScript、React | 約5年 |
 | Django | 約2年 |
 
